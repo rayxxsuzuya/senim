@@ -1076,6 +1076,82 @@ html {
   max-width: 100%;
 }
 
+.widgets__tel {
+    position: fixed;
+    right: 20px;
+    bottom: 100px;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    text-align: center;
+    z-index: 9999;
+}
+
+.widgets__tel::after, .widgets__tel::before {
+    content: "";
+    display: block;
+    position: absolute;
+    border: 50%;
+    border: 1px solid #333333;
+    left: -20px;
+    right: -20px;
+    top: -20px;
+    bottom: -20px;
+    border-radius: 50%;
+    animation: animate 1.5s 
+linear infinite;
+    opacity: 0;
+    backface-visibility: hidden;
+}
+
+.widgets__tel:after {
+    animation-delay: 0.5s;
+}
+
+.widgets__whatsapp {
+    position: fixed;
+    right: 10px;
+    bottom: 0;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    text-align: center;
+    z-index: 9999;
+}
+
+.widgets__whatsapp::after, .widgets__whatsapp::before {
+    content: "";
+    display: block;
+    position: absolute;
+    border: 50%;
+    border: 1px solid #25D366;
+    left: -20px;
+    right: -20px;
+    top: -20px;
+    bottom: -20px;
+    border-radius: 50%;
+    animation: animate 1.5s 
+linear infinite;
+    opacity: 0;
+    backface-visibility: hidden;
+}
+
+.widgets__whatsapp:after {
+    animation-delay: 0.5s;
+}
+
+@keyframes animate {
+  0% {
+    transform: scale(0.5);
+    opacity: 0;
+}
+50% {
+    opacity: 1;
+}
+100% {
+    transform: scale(1.2);
+    opacity: 0;
+}
+}
+
 @media (max-width: 1320px) {
   .steps__item:nth-child(5):before {
     display: none;
